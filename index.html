@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header id="hero">
+  <video autoplay loop muted id="video-background">
+    <source src="images/background-loop.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <nav class="navbar">
+    <span class="logo">My Portfolio</span>
+    
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+      ☰
+    </button>
+  </nav>
+
+  <div class="hero-content">
+    <h1>Ram Bahadur Laama</h1>
+    <p>Frontend Developer & UI/UX Enthusiast</p>
+  </div>
+</header>
+
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate frontend developer who enjoys crafting beautiful,
+    responsive, and interactive websites using HTML, CSS, and JavaScript.
+  </p>
+</section>
+
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills-row">
+    <div class="skill-card">HTML5</div>
+    <div class="skill-card">CSS3</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">React</div>
+  </div>
+</section>
+
+
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div id="projects-grid">
+    <div class="project-card">
+      <h3>Project One</h3>
+      <p>The project one includes these things.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Project Two</h3>
+      <p>The project two includes these things.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Project Three</h3>
+      <p>The project three includes these things.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contact-form">
+    <label>Name</label>
+    <input type="text" id="name" />
+
+    <label>Email</label>
+    <input type="email" id="email" />
+
+    <label>Your Message</label>
+    <textarea id="message"></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div id="form-message"></div>
+</section>
+
+
+<footer>
+  <p>&copy; 2025 Ram Bahadur Laama. All Rights Reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
